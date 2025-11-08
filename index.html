@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PARCIAL #2 </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PARCIAL #2 </h1>
+            <p>Resolución de problemas matemáticos básicos</p>
+        </header>
+        
+        <!-- Sección de funciones especiales -->
+        <div class="functions-grid">
+
+        <!-- PROBLEMA 1 suma tres números constantes -->
+            <div class="function-card"> 
+                <h3>Suma de Tres Valores</h3>
+                <p>Calcula la suma de tres números constantes distintos</p>
+                <div class="input-group">
+                    <label for="num1">Primer número:</label>
+                    <input type="number" id="num1" placeholder="Número 1" step="any">
+                    <label for="num2">Segundo número:</label>
+                    <input type="number" id="num2" placeholder="Número 2" step="any">
+                    <label for="num3">Tercer número:</label>
+                    <input type="number" id="num3" placeholder="Número 3" step="any">
+                </div>
+                <button id="sumBtn" class="action-btn">Calcular Suma</button>
+                <div class="result" id="sumResult"></div>
+            </div>
+
+            <!-- PROBLEMA 2 se introduce un número entero y lo transforma al cuadrado-->
+            <div class="function-card">
+                <h3>Cuadrado de un Número</h3>
+                <p>Calcula el cuadrado de un número entero</p>
+                <div class="input-group">
+                    <label for="squareNum">Número:</label>
+                    <input type="number" id="squareNum" placeholder="Ingrese un número" step="any">
+                </div>
+                <button id="squareBtn" class="action-btn">Calcular Cuadrado</button>
+                <div class="result" id="squareResult"></div>
+            </div>
+            
+            <!-- PROBLEMA 3 Da la nota de un estudiante con su nombre -->
+            <div class="function-card">
+                <h3>Promedio de Calificaciones</h3>
+                <p>Calcula el promedio de tres calificaciones</p>
+                <div class="input-group">
+                    <label for="studentName">Nombre del estudiante:</label>
+                    <input type="text" id="studentName" placeholder="Nombre del estudiante">
+                    <label for="grade1">Calificación 1:</label>
+                    <input type="number" id="grade1" placeholder="0-20" min="0" max="20" step="0.1">
+                    <label for="grade2">Calificación 2:</label>
+                    <input type="number" id="grade2" placeholder="0-20" min="0" max="20" step="0.1">
+                    <label for="grade3">Calificación 3:</label>
+                    <input type="number" id="grade3" placeholder="0-20" min="0" max="20" step="0.1">
+                </div>
+                <button id="averageBtn" class="action-btn">Calcular Promedio</button>
+                <div class="result" id="averageResult"></div>
+            </div>
+            
+            <!-- PROBLEMA 4 Se hace la Conversión de unidades (metros) a KM y CM-->
+            <div class="function-card">
+                <h3>Conversión de Unidades</h3>
+                <p>Convierte metros a centímetros y kilómetros</p>
+                <div class="input-group">
+                    <label for="meters">Metros:</label>
+                    <input type="number" id="meters" placeholder="Metros a convertir" step="any">
+                </div>
+                <button id="convertBtn" class="action-btn">Convertir</button>
+                <div class="result" id="convertResult"></div>
+            </div>
+            
+            <!-- PROBLEMA 5 me dice cual es el numero mayor y menor  -->
+            <div class="function-card">
+                <h3>Comparación de Dos Valores</h3>
+                <p>Determina cuál número es mayor, cuál es menor y su diferencia</p>
+                <div class="input-group">
+                    <label for="compareNum1">Primer número:</label>
+                    <input type="number" id="compareNum1" placeholder="Primer número" step="any">
+                    <label for="compareNum2">Segundo número:</label>
+                    <input type="number" id="compareNum2" placeholder="Segundo número" step="any">
+                </div>
+                <button id="compareBtn" class="action-btn">Comparar</button>
+                <div class="result" id="compareResult"></div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>Programación Web III (2229) - Facultad de Informática, Electrónica y Comunicaciones</p>
+            <p>ELAVORADO POR: Jackeline Ibarra</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
